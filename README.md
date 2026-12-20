@@ -306,7 +306,7 @@ tests/                      # Comprehensive test suite
 
 ## 📄 License
 
-MIT License - see LICENSE file for details.
+**Apache-2.0 + No Claude Exclusion** (`LicenseRef-Apache-2.0-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, Claude, Claude Code, and associated crawlers/proxies.
 
 ## 🙏 Acknowledgments
 
