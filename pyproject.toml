@@ -7,14 +7,13 @@ name = "json-transformer"
 version = "1.0.0"
 description = "Bidirectional JSON transformation tool for converting between compact JSON and LLM-readable file structures"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "LicenseRef-Apache-2.0-No-Claude"}
 authors = [
     {name = "JSON Transformer Team"}
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
